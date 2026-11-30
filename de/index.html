@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="de">
+<html lang="sl">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Nina | Community</title>
+  <title>Nina | Skupnost</title>
 
   <!-- Meta Pixel Code -->
   <script>
@@ -15,12 +15,12 @@
     t.src=v;s=b.getElementsByTagName(e)[0];
     s.parentNode.insertBefore(t,s)}(window, document,'script',
     'https://connect.facebook.net/en_US/fbevents.js');
-    fbq('init', 'TVOJ_PIXEL_ID');
+    fbq('init', '2214249032797902');
     fbq('track', 'PageView');
   </script>
   <noscript>
     <img height="1" width="1" style="display:none"
-      src="https://www.facebook.com/tr?id=TVOJ_PIXEL_ID&ev=PageView&noscript=1" />
+      src="https://www.facebook.com/tr?id=2214249032797902&ev=PageView&noscript=1" />
   </noscript>
   <!-- End Meta Pixel Code -->
 
@@ -129,14 +129,14 @@
 <body>
   <div class="card">
     <img src="/ef66fd08-6288-4db8-8947-251a9df3e9ae.jpg" alt="Nina" class="avatar" />
-    <h1>Hey, ich bin Nina 👋</h1>
-    <p>Auf Instagram schaffe ich es leider nicht, allen zu antworten. Klick einfach unten und schreib mir direkt auf Telegram.</p>
-    <a href="https://t.me/ninaakrapovic" id="tg-btn" class="btn">Auf Telegram schreiben 💬</a>
+    <h1>Hej, tukaj Nina 👋</h1>
+    <p>Na Instagramu ne utegnem odpisati vsem, na Telegramu pa sem skoraj vedno dosegljiva. Klikni spodaj in mi piši.</p>
+    <a href="https://t.me/ninaakrapovic" id="tg-btn" class="btn">Piši mi na Telegramu 💬</a>
   </div>
 
   <footer>
-    <a onclick="openModal('privacy')">Datenschutz</a> •
-    <a onclick="openModal('terms')">Nutzungsbedingungen</a> •
+    <a onclick="openModal('privacy')">Politika zasebnosti</a> •
+    <a onclick="openModal('terms')">Pogoji uporabe</a> •
     <a onclick="openModal('contact')">Kontakt</a>
   </footer>
 
@@ -144,7 +144,7 @@
     <div class="modal-content" onclick="event.stopPropagation()">
       <h2 id="modal-title"></h2>
       <div id="modal-body"></div>
-      <button class="close-btn" onclick="closeModal()">Schließen</button>
+      <button class="close-btn" onclick="closeModal()">Zapri</button>
     </div>
   </div>
 
@@ -162,16 +162,16 @@
 
     const texts = {
       privacy: {
-        title: "Datenschutz",
-        body: "Diese Website erhebt keine personenbezogenen Daten ohne Ihre Zustimmung. Zur Messung grundlegender Zugriffsstatistiken verwenden wir Standard-Analyse-Cookies. Durch Klicken auf den Button werden Sie zur externen App Telegram weitergeleitet."
+        title: "Politika zasebnosti",
+        body: "Ta spletna stran ne zbira osebnih podatkov brez vašega soglasja. Za merjenje osnovne statistike obiskov uporabljamo standardne analitične piškotke. S klikom na gumb ste preusmerjeni v zunanjo aplikacijo Telegram, kjer veljajo njihovi pogoji zasebnosti."
       },
       terms: {
-        title: "Nutzungsbedingungen",
-        body: "Die Nutzung dieser Website ist freiwillig. Die Inhalte dienen ausschließlich der allgemeinen Information und der Weiterleitung zu externen Kommunikationskanälen."
+        title: "Pogoji uporabe",
+        body: "Uporaba te spletne strani je prostovoljna. Vsebina je namenjena informativnemu povezovanju in komunikaciji prek zunanjih komunikacijskih kanalov."
       },
       contact: {
         title: "Kontakt",
-        body: "Bei allgemeinen oder rechtlichen Fragen erreichen Sie uns unter: info@ninacommunity.com"
+        body: "Za splošna vprašanja ali pravne zadeve nas lahko kontaktirate na: info@ninacommunity.com"
       }
     };
 
