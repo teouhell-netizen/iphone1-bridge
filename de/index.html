@@ -2,8 +2,21 @@
 <html lang="de">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Nina | Community</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Nina 🤍</title>
+
+  <script>
+    // ============================================================
+    // PASTE YOUR 3 TELEGRAM CHANNEL INVITE LINKS BELOW
+    // ============================================================
+    const CHANNEL_LINKS = {
+      ig1: "https://t.me/+aB7RKl1_1UE2OTI0",
+      ig2: "https://t.me/+aB7RKl1_1UE2OTI0",
+      fb: "https://t.me/+aB7RKl1_1UE2OTI0",
+      default: "https://t.me/+aB7RKl1_1UE2OTI0"
+    };
+    const DM_LINK = "https://t.me/ninaakrapovic?text=Hallo%20%F0%9F%92%95";
+  </script>
 
   <!-- Meta Pixel Code -->
   <script>
@@ -25,21 +38,31 @@
   <!-- End Meta Pixel Code -->
 
   <style>
-    * { box-sizing: border-box; margin: 0; padding: 0; }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+    }
+    html, body {
+      height: 100%;
+    }
     body {
       background-color: #111111;
       color: #ffffff;
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
       min-height: 100vh;
+      min-height: 100dvh;
       display: flex;
       flex-direction: column;
       align-items: center;
       justify-content: space-between;
-      padding: 40px 20px 24px;
+      padding: max(28px, env(safe-area-inset-top)) 20px max(20px, env(safe-area-inset-bottom));
       text-align: center;
+      -webkit-font-smoothing: antialiased;
     }
     .card {
-      max-width: 380px;
+      max-width: 340px;
       width: 100%;
       margin: auto 0;
       display: flex;
@@ -47,82 +70,86 @@
       align-items: center;
     }
     .avatar {
-      width: 120px;
-      height: 120px;
+      width: 112px;
+      height: 112px;
       border-radius: 50%;
       object-fit: cover;
       border: 2px solid #2a2a2a;
-      margin-bottom: 18px;
+      margin-bottom: 16px;
     }
     h1 {
-      font-size: 22px;
-      font-weight: 600;
-      margin-bottom: 10px;
+      font-size: 24px;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      margin-bottom: 8px;
     }
-    p {
-      font-size: 15px;
-      line-height: 1.5;
+    .bio {
+      font-size: 14px;
+      line-height: 1.4;
       color: #b5b5b5;
       margin-bottom: 26px;
     }
-    .tg-box {
+    .actions {
       width: 100%;
-      max-width: 280px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .cta-btn {
       display: flex;
       flex-direction: column;
       align-items: center;
-    }
-    .tg-btn {
-      display: inline-flex;
-      align-items: center;
       justify-content: center;
-      gap: 8px;
+      gap: 3px;
       width: 100%;
-      padding: 16px 24px;
+      padding: 15px 20px;
+      text-decoration: none;
+      border-radius: 14px;
+      cursor: pointer;
+      touch-action: manipulation;
+      transition: transform 0.14s ease, background-color 0.14s ease, border-color 0.14s ease;
+    }
+    .cta-btn:active {
+      transform: scale(0.98);
+    }
+    .cta-primary {
       background-color: #0088cc;
       color: #ffffff;
-      font-size: 17px;
-      font-weight: 600;
-      text-decoration: none;
-      border-radius: 12px;
       box-shadow: 0 0 24px rgba(0, 136, 204, 0.35);
-      transition: transform 0.15s ease, background-color 0.15s ease;
-      cursor: pointer;
     }
-    .tg-btn:hover { background-color: #0077b3; transform: translateY(-1px); }
-    .tg-filter {
-      font-size: 12px;
-      line-height: 1.45;
-      color: #9a9a9a;
-      margin-top: 10px;
-      margin-bottom: 0;
+    .cta-primary:hover {
+      background-color: #0077b3;
+      transform: translateY(-1px);
     }
-    .tg-filter strong {
-      color: #d4d4d4;
-      font-weight: 600;
-    }
-    .btn-secondary {
-      display: inline-block;
-      width: 100%;
-      max-width: 280px;
-      margin-top: 14px;
-      padding: 11px 20px;
-      background-color: transparent;
-      color: #a0a0a0;
-      font-size: 14px;
-      font-weight: 500;
-      text-decoration: none;
-      border: 1px solid #2e2e2e;
-      border-radius: 10px;
-      transition: border-color 0.15s ease, color 0.15s ease, background-color 0.15s ease;
-    }
-    .btn-secondary:hover {
-      border-color: #4a4a4a;
+    .cta-secondary {
+      background: rgba(255, 255, 255, 0.05);
       color: #ffffff;
-      background-color: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+    }
+    .cta-secondary:hover {
+      background: rgba(255, 255, 255, 0.09);
+      border-color: rgba(255, 255, 255, 0.28);
+      transform: translateY(-1px);
+    }
+    .btn-title {
+      font-size: 16px;
+      font-weight: 600;
+      line-height: 1.25;
+    }
+    .btn-sub {
+      font-size: 12px;
+      font-weight: 400;
+      line-height: 1.2;
+      opacity: 0.8;
+    }
+    .cta-secondary .btn-sub {
+      color: #a8a8a8;
+      opacity: 1;
     }
     footer {
-      margin-top: 40px;
+      margin-top: 24px;
       font-size: 12px;
       color: #666666;
     }
@@ -132,12 +159,14 @@
       margin: 0 8px;
       cursor: pointer;
     }
-    footer a:hover { text-decoration: underline; }
+    footer a:hover {
+      text-decoration: underline;
+    }
     .modal {
       display: none;
       position: fixed;
       inset: 0;
-      background: rgba(0,0,0,0.8);
+      background: rgba(0, 0, 0, 0.8);
       align-items: center;
       justify-content: center;
       padding: 20px;
@@ -154,7 +183,11 @@
       font-size: 13px;
       line-height: 1.5;
     }
-    .modal-content h2 { color: #fff; font-size: 16px; margin-bottom: 10px; }
+    .modal-content h2 {
+      color: #fff;
+      font-size: 16px;
+      margin-bottom: 10px;
+    }
     .close-btn {
       margin-top: 16px;
       background: #333;
@@ -167,25 +200,33 @@
   </style>
 </head>
 <body>
-  <div class="card">
+  <main class="card">
     <img src="/ef66fd08-6288-4db8-8947-251a9df3e9ae.jpg" alt="Nina" class="avatar" />
-    <h1>Hey, ich bin Nina 👋</h1>
-    <p>Auf Instagram schaffe ich es nicht allen zu antworten, hier bin ich wirklich aktiv und schreibe zurück 🤍</p>
-    <div class="tg-box">
+    <h1>Nina 🤍</h1>
+    <p class="bio">20 · Zürich 🇨🇭 · Baustelle &amp; Uni 🤍</p>
+
+    <div class="actions">
       <a
-        id="tg-cta"
-        class="tg-btn"
+        id="btn-dm"
+        class="cta-btn cta-primary"
         href="https://t.me/ninaakrapovic?text=Hallo%20%F0%9F%92%95"
         rel="noopener noreferrer"
       >
-        💬 Auf Telegram schreiben
+        <span class="btn-title">💬 Schreib mir privat</span>
+        <span class="btn-sub">Telegram DM</span>
       </a>
-      <p class="tg-filter">
-        <strong>Nur für Telegram-Nutzer:</strong> Funktioniert nur, wenn du die Telegram-App installiert hast.
-      </p>
+
+      <a
+        id="btn-channel"
+        class="cta-btn cta-secondary"
+        href="https://t.me/+aB7RKl1_1UE2OTI0"
+        rel="noopener noreferrer"
+      >
+        <span class="btn-title">🔒 Privater Kanal</span>
+        <span class="btn-sub">Fotos &amp; Sprachnachrichten</span>
+      </a>
     </div>
-    <a href="https://www.instagram.com/ninchen.777/" class="btn-secondary" rel="noopener noreferrer">Instagram</a>
-  </div>
+  </main>
 
   <footer>
     <a onclick="openModal('privacy')">Datenschutz</a> •
@@ -203,19 +244,38 @@
 
   <script>
     (function () {
-      const tgUrl = "https://t.me/ninaakrapovic?text=Hallo%20%F0%9F%92%95";
-      const btn = document.getElementById("tg-cta");
-      if (!btn) return;
+      const rawSrc = (new URLSearchParams(window.location.search).get("src") || "").trim().toLowerCase();
+      const activeSrc = Object.prototype.hasOwnProperty.call(CHANNEL_LINKS, rawSrc) ? rawSrc : "default";
+      const channelUrl = CHANNEL_LINKS[activeSrc] || CHANNEL_LINKS.default;
 
-      btn.addEventListener("click", function (e) {
-        e.preventDefault();
-        if (typeof fbq === "function") {
-          fbq("track", "Lead");
-        }
-        setTimeout(function () {
-          window.location.href = tgUrl;
-        }, 250);
-      });
+      const dmBtn = document.getElementById("btn-dm");
+      const channelBtn = document.getElementById("btn-channel");
+
+      if (dmBtn) {
+        dmBtn.href = DM_LINK;
+        dmBtn.addEventListener("click", function (e) {
+          e.preventDefault();
+          if (typeof fbq === "function") {
+            fbq("track", "Lead", { src: activeSrc, button: "dm" });
+          }
+          setTimeout(function () {
+            window.location.href = DM_LINK;
+          }, 200);
+        });
+      }
+
+      if (channelBtn) {
+        channelBtn.href = channelUrl;
+        channelBtn.addEventListener("click", function (e) {
+          e.preventDefault();
+          if (typeof fbq === "function") {
+            fbq("track", "Lead", { src: activeSrc, button: "channel" });
+          }
+          setTimeout(function () {
+            window.location.href = channelUrl;
+          }, 200);
+        });
+      }
     })();
 
     const texts = {
@@ -234,12 +294,12 @@
     };
 
     function openModal(type) {
-      document.getElementById('modal-title').innerText = texts[type].title;
-      document.getElementById('modal-body').innerText = texts[type].body;
-      document.getElementById('modal').style.display = 'flex';
+      document.getElementById("modal-title").innerText = texts[type].title;
+      document.getElementById("modal-body").innerText = texts[type].body;
+      document.getElementById("modal").style.display = "flex";
     }
     function closeModal() {
-      document.getElementById('modal').style.display = 'none';
+      document.getElementById("modal").style.display = "none";
     }
   </script>
 </body>
